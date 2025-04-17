@@ -25,7 +25,7 @@ The Hotel AFDD system is a comprehensive solution for monitoring and managing Io
 ### Key Capabilities
 
 - Real-time monitoring of multiple sensor types (IAQ, Power, Presence)
-- Automatic fault detection with configurable thresholds
+- Automatic fault detection 
 - Multi-level severity classification for alerts prioritization
 - Real-time dashboard with fault status visualization
 - Historical data analysis and trend visualization
@@ -75,7 +75,7 @@ The Hotel AFDD system follows an event-driven architecture with the following la
 2. Data is published to RabbitMQ with appropriate routing keys
 3. Fault Detection Agent subscribes to sensor data and analyzes it
 4. Detected faults are published back to RabbitMQ
-5. Django backend stores data in TimescaleDB and syncs to Supabase
+5. Django backend subscribes to RabbitMQ and stores data in TimescaleDB and syncs to Supabase
 6. Frontend subscribes to real-time updates via Supabase
 7. User interactions (like acknowledging alarms) update the database in real-time
 
