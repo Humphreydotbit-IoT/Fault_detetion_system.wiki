@@ -947,7 +947,6 @@ const formatBangkokTime = (dateString: string) => {
 
 4. Access the application:
    - Frontend: http://localhost:8080
-   - Supabase Studio: http://localhost:8000 (if configured)
    - RabbitMQ Management: http://localhost:15672 (guest/guest)
 
 ### Configuration Options
@@ -1030,6 +1029,4 @@ Analysis of historical fault data could enable predictive maintenance:
 
 5. **Performance Optimizations**:
    - Data Retention Policies: Implement TimescaleDB's data retention features
-   - Continuous Aggregates: Use TimescaleDB's continuous aggregates for efficient analytics
-   - Horizontal Scaling: Implement sharding for extremely large deployments
    - Redundancy: Add failover and high availability features
