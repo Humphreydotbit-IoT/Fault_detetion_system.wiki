@@ -339,10 +339,8 @@ The system uses two primary tables implemented as TimescaleDB hypertables:
 
 #### Sensor Readings Table (`sensors_sensorreading`)
 
-```
-+-------------+--------------------------+-------------+----------+
-|   Column    |           Type           | Nullable    | Default  |
-+-------------+--------------------------+-------------+----------+
+| Column      | Type                     | Nullable    | Default  |
+|-------------|--------------------------|-------------|----------|
 | id          | integer (PK)             | not null    | seq      |
 | time        | timestamp with time zone | not null    |          |
 | sensor_id   | bigint                   | not null    |          |
@@ -354,17 +352,12 @@ The system uses two primary tables implemented as TimescaleDB hypertables:
 | sensor_type | text                     | not null    |          |
 | floor       | smallint                 | not null    |          |
 | room        | smallint                 | not null    |          |
-+-------------+--------------------------+-------------+----------+
-```
-
 This table stores all sensor readings with a unique constraint on `time` and `sensor_id`.
 
 #### Equipment Faults Table (`equipment_faults`)
 
-```
-+-------------+--------------------------+-------------+----------+
-|   Column    |           Type           | Nullable    | Default  |
-+-------------+--------------------------+-------------+----------+
+| Column      | Type                     | Nullable    | Default  |
+|-------------|--------------------------|-------------|----------|
 | id          | integer (PK)             | not null    | seq      |
 | time        | timestamp with time zone | not null    |          |
 | floor       | smallint                 | not null    |          |
@@ -373,8 +366,6 @@ This table stores all sensor readings with a unique constraint on `time` and `se
 | fault_flags | integer                  | not null    |          |
 | severity    | smallint                 | not null    |          |
 | resolved    | boolean                  | null        | false    |
-+-------------+--------------------------+-------------+----------+
-```
 
 This table stores detected faults with a severity classification system:
 - **Severity 1**: Low (warning)
