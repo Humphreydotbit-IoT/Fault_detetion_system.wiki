@@ -19,7 +19,7 @@ Welcome to the documentation for the Hotel Automatic Fault Detection and Diagnos
 
 ## System Overview
 
-The Hotel AFDD system is a comprehensive solution for monitoring and managing IoT devices installed within hotel rooms. The system automatically detects faults based on real-time IoT sensor data and predefined thresholds, then issues alarms and alerts accordingly. It provides a web interface for managing alarms and configuring fault detection logic.
+The Hotel AFDD system is a comprehensive solution for monitoring and managing IoT devices installed within hotel rooms. The system automatically detects faults based on real-time IoT sensor data and predefined thresholds, then issues alarms and alerts accordingly. It provides a web interface.
 
 
 ### Key Capabilities
