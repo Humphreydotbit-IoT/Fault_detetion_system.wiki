@@ -682,7 +682,7 @@ The interface is fully responsive, adapting to various device sizes:
 | id          | text                   | Unique identifier for each reading   |
 | sensor_id   | bigint                 | Identifier for the physical sensor   |
 | sensor_type | text                   | Type of the sensor                   |
-| floor       | smallint               | Floor number (1-5)                   |
+| floor       | smallint               | Floor number (1-3)                   |
 | room        | smallint               | Room number (1-5)                    |
 | time        | timestamp with time zone | Timestamp of the reading           |
 | temperature | double precision       | Temperature reading (°C)             |
