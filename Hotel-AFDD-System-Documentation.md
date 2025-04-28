@@ -923,7 +923,6 @@ const formatBangkokTime = (dateString: string) => {
 
 - Docker and Docker Compose
 - Git
-- At least 4GB of RAM for the complete stack
 - Network access to ports 80, 5432, 5433, and 5672
 
 ### Quick Start
